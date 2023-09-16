@@ -5,7 +5,7 @@ Welcome to the beeptoolkit-guide wiki!
 Our company has been based in Petah Tikva (Israel) since 2019.
 First of all - IDE (Integrated Development Environment) BEEPTOOLKIT The  visual automata-based programming tool platform based on a PC running Windows 10 iOT / LTSC. It is a programming aggregator for the develop and prototyping of automatiocs, robotics and intelligent systems, which is installed on desk PCs, tablets, SBCs or Sticks (86 x 64).
 
-It is both an IDE and a in soft real time Soft controller.
+This is a switch method using FSM, where you have 64 output and 640 input configurable channels to collect data and control all types of loads in accordance with your ideas (Soft real time).
 
 This is a software simulation with no connection or hardware connection using inexpensive USB I/O modules for the required number of input or output channels for collection and control. 
  
